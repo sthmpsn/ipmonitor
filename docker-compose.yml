@@ -1,0 +1,16 @@
+
+services:
+  ipmonitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ipmonitor:latest
+    container_name: ipmonitor
+    env_file:
+      - .env
+    volumes:
+      - ipmonitor-data:/data
+    restart: unless-stopped
+
+volumes:
+  ipmonitor-data:
