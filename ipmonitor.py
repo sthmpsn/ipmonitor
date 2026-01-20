@@ -12,7 +12,7 @@ from pathlib import Path
 CHECK_INTERVAL = int(os.getenv("CHECK_INTERVAL", "300"))  # seconds
 IP_API_URL = os.getenv("IP_API_URL", "https://api.ipify.org")
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL")
-ENSHROUDED_PORT = os.getenv("ENSHROUDED_PORT", "15069")
+ENSHROUDED_PORT = os.getenv("ENSHROUDED_PORT")
 
 STATE_FILE = Path(os.getenv("STATE_FILE", "/data/last_ip.txt"))
 

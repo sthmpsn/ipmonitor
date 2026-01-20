@@ -18,6 +18,5 @@ USER appuser
 ENV CHECK_INTERVAL=300
 ENV STATE_FILE=/data/last_ip.txt
 ENV IP_API_URL=https://api.ipify.org
-ENV ENSHROUDED_PORT=15069
 
 CMD ["python", "ipmonitor.py"]
